@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Themes | CVReader</title><link rel="stylesheet" href="UIEngine.css"></head><body><main class="library"><nav class="site-nav" aria-label="Main navigation"><a href="index.html">Title</a><a href="Home.html">Library</a><a href="Settings.html">Settings</a><a href="About.html">About</a></nav><header class="page-header"><p class="eyebrow">MAKE IT YOURS</p><h1>Reading themes</h1><p>Choose a palette to apply across CVReader, or import your own.</p></header><section class="theme-library"><div id="readerThemeShowcase" class="theme-grid" aria-label="Available reader themes"></div><div class="panel import-theme"><h2>Import a theme</h2><p>Choose a JSON theme with a name and six-digit hex background and text colors, or an image under 2 MB.</p><label class="file-picker" for="themeFileInput">Choose a theme file<input id="themeFileInput" type="file" accept=".json,application/json,.png,image/png,.svg,image/svg+xml,.jpg,.jpeg,image/jpeg,.webp,image/webp"></label><p id="themeImportStatus" class="status" role="status" aria-live="polite"></p><details><summary>JSON format example</summary><pre>{
+  "name": "Sepia",
+  "background": "#f4ecd8",
+  "text": "#342b1c",
+  "surface": "#fff8e8",
+  "accent": "#8c6239"
+}</pre></details></div></section><a class="back-link" href="Home.html">← Back to your library</a></main><script src="script.js"></script></body></html>
